@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "stats": {
-  "profs": 111,
+  "profs": 110,
   "pays": 20
  },
  "features": [
@@ -430,23 +430,6 @@
     "ville": "Paris",
     "pays": "France",
     "insta": "https://instagram.com/nadiabensalah"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     0.25682,
-     49.56811
-    ]
-   },
-   "properties": {
-    "nom": "Téo G.",
-    "ini": "TG",
-    "ville": "Manéglise",
-    "pays": "France",
-    "insta": "https://instagram.com/teo.gthr"
    }
   },
   {
