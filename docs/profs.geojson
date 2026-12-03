@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
- "maj": "2026-12-01",
+ "maj": "2026-12-03",
  "stats": {
-  "profs": 110,
+  "profs": 112,
   "pays": 20
  },
  "features": [
@@ -430,6 +430,40 @@
     "ville": "Paris",
     "pays": "France",
     "insta": "https://instagram.com/nadiabensalah"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.25682,
+     49.56811
+    ]
+   },
+   "properties": {
+    "nom": "Teo G.",
+    "ini": "TG",
+    "ville": "Maneglise",
+    "pays": "France",
+    "insta": "https://instagram.com/teo.gthr"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.347,
+     48.859
+    ]
+   },
+   "properties": {
+    "nom": "Natacha V.",
+    "ini": "NV",
+    "ville": "Paris",
+    "pays": "France",
+    "insta": "https://instagram.com/natvdbg"
    }
   },
   {
