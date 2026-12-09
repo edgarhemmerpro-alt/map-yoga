@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "stats": {
-  "profs": 112,
+  "profs": 115,
   "pays": 20
  },
  "features": [
@@ -287,6 +287,25 @@
     "site": "https://www.astridcandice.com",
     "insta": "https://instagram.com/astridcandice_",
     "ico": "icons/rec6CV4wS5fkMZzKL.ico"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.20975,
+     49.70535
+    ]
+   },
+   "properties": {
+    "nom": "Arthur V.",
+    "ini": "AV",
+    "ville": "Etretat",
+    "pays": "France",
+    "site": "https://www.yoga-etretat.com",
+    "insta": "https://instagram.com/yoga_with_arthur",
+    "ico": "icons/rec6REDfpev8qtGKJ.png"
    }
   },
   {
@@ -768,6 +787,23 @@
     "site": "https://www.anyes-yoga.com/",
     "insta": "https://instagram.com/anyes_yoga",
     "ico": "icons/recMdqH8uOUTh7AEN.png"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.92396,
+     48.76806
+    ]
+   },
+   "properties": {
+    "nom": "Thibault L.",
+    "ini": "TL",
+    "ville": "Maurepas",
+    "pays": "France",
+    "insta": "https://instagram.com/philoetthibo"
    }
   },
   {
@@ -1990,6 +2026,25 @@
     "ville": "Abidjan",
     "pays": "Côte d'Ivoire",
     "insta": "https://instagram.com/leagnmt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.44424,
+     43.60446
+    ]
+   },
+   "properties": {
+    "nom": "Coralie P.",
+    "ini": "CP",
+    "ville": "toulouse",
+    "pays": "france",
+    "site": "https://www.yogalie.fr",
+    "insta": "https://instagram.com/coralie_yogalie_toulouse",
+    "ico": "icons/reczmYkUEVKhOzQDF.png"
    }
   }
  ]
