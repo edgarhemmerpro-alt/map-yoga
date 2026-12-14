@@ -1,8 +1,8 @@
 {
  "type": "FeatureCollection",
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "stats": {
-  "profs": 115,
+  "profs": 116,
   "pays": 20
  },
  "features": [
@@ -1990,6 +1990,23 @@
     "ini": "AG",
     "ville": "PARIS",
     "pays": "FRANCE"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.4338,
+     43.60408
+    ]
+   },
+   "properties": {
+    "nom": "Ameltée Z.",
+    "ini": "AZ",
+    "ville": "Toulouse",
+    "pays": "France",
+    "insta": "https://instagram.com/kaya.toulouse"
    }
   },
   {
