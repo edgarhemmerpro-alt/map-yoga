@@ -1,6 +1,6 @@
 {
  "type": "FeatureCollection",
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "stats": {
   "profs": 116,
   "pays": 20
@@ -1701,23 +1701,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.5944,
-     49.25937
-    ]
-   },
-   "properties": {
-    "nom": "Celia Z.",
-    "ini": "CZ",
-    "ville": "Tromborn",
-    "pays": "France",
-    "insta": "https://instagram.com/mzelle_z"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -61.10022,
      14.6277
     ]
@@ -1974,6 +1957,24 @@
     "ville": "Paris",
     "pays": "France",
     "insta": "https://instagram.com/_anitash_"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.71855,
+     44.69995
+    ]
+   },
+   "properties": {
+    "nom": "Christelle G.",
+    "ini": "CG",
+    "ville": "Reilhac",
+    "pays": "france",
+    "site": "https://chorege15.fr",
+    "ico": "icons/recxvTn2vgpp4xroK.png"
    }
   },
   {
